@@ -1,0 +1,17 @@
+export const learningResources = {
+  SQL: { title: 'SQL for Data Analysis', provider: 'Mode', kind: 'Free course', time: '4h', url: 'https://mode.com/sql-tutorial/' },
+  Excel: { title: 'Excel Skills for Business', provider: 'Coursera', kind: 'Free course', time: '3h', url: 'https://www.coursera.org/learn/excel-essentials' },
+  'Data Visualization': { title: 'Data Visualization with Tableau', provider: 'Tableau', kind: 'Project', time: '2h', url: 'https://www.tableau.com/learn/training' },
+  Statistics: { title: 'Introduction to Statistics', provider: 'Khan Academy', kind: 'Free course', time: '5h', url: 'https://www.khanacademy.org/math/statistics-probability' },
+  Python: { title: 'Python for Everybody', provider: 'PY4E', kind: 'Free course', time: '6h', url: 'https://www.py4e.com/lessons' },
+  'HTML & CSS': { title: 'Responsive Web Design', provider: 'freeCodeCamp', kind: 'Free course', time: '8h', url: 'https://www.freecodecamp.org/learn/2022/responsive-web-design/' },
+  JavaScript: { title: 'JavaScript Algorithms', provider: 'freeCodeCamp', kind: 'Free course', time: '10h', url: 'https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/' },
+  React: { title: 'React Foundations', provider: 'Scrimba', kind: 'Free course', time: '4h', url: 'https://scrimba.com/learn-react-c0e' },
+  Git: { title: 'Git & GitHub for Beginners', provider: 'GitHub', kind: 'Free course', time: '2h', url: 'https://docs.github.com/en/get-started/quickstart/hello-world' },
+  APIs: { title: 'Build a REST API', provider: 'Postman', kind: 'Project', time: '3h', url: 'https://learning.postman.com/docs/getting-started/first-steps/build-first-request/' },
+  'User Research': { title: 'User Research Methods', provider: 'Interaction Design', kind: 'Free guide', time: '3h', url: 'https://www.interaction-design.org/literature/topics/user-research' },
+  Roadmapping: { title: 'Product Roadmap Planning', provider: 'ProductPlan', kind: 'Free guide', time: '2h', url: 'https://www.productplan.com/learn/what-is-a-product-roadmap/' },
+  Analytics: { title: 'Product Analytics', provider: 'Mixpanel', kind: 'Free course', time: '4h', url: 'https://mixpanel.com/blog/product-analytics/' },
+  'Stakeholder Communication': { title: 'Communicating with Stakeholders', provider: 'Atlassian', kind: 'Free guide', time: '2h', url: 'https://www.atlassian.com/blog/productivity/how-to-communicate-effectively-at-work' },
+  Prioritization: { title: 'RICE Prioritization', provider: 'ProductPlan', kind: 'Free guide', time: '2h', url: 'https://www.productplan.com/glossary/rice-scoring-model/' },
+}
