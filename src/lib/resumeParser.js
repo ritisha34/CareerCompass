@@ -13,10 +13,11 @@ export async function extractTextFromPdf(file) {
     throw new Error('The PDF must be 5 MB or smaller.')
   }
 
-  let document
+  let loadingTask
   try {
     const data = await file.arrayBuffer()
-    document = await pdfjs.getDocument({ data }).promise
+    loadingTask = pdfjs.getDocument({ data })
+    const document = await loadingTask.promise
     const pageTexts = []
 
     for (let pageNumber = 1; pageNumber <= document.numPages; pageNumber += 1) {
@@ -34,6 +35,6 @@ export async function extractTextFromPdf(file) {
     if (error.message.startsWith('No selectable text')) throw error
     throw new Error(`The PDF could not be read. ${error.message}`)
   } finally {
-    await document?.destroy()
+    await loadingTask?.destroy()
   }
 }
